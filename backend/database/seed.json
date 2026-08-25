@@ -1,0 +1,3078 @@
+{
+  "ponds": [
+    {
+      "id": "F3r3_UOWhP",
+      "pondId": "PND-001",
+      "name": "Periya Kulam",
+      "location": "Anna Nagar, Madurai",
+      "latitude": 9.9252,
+      "longitude": 78.1198,
+      "district": "Madurai",
+      "state": "Tamil Nadu",
+      "panchayat": "Madurai Corporation",
+      "pondType": "Urban Pond",
+      "responsibleAuthority": "Madurai Corporation - Env. Cell",
+      "installationDate": "2026-02-01",
+      "healthScore": 92,
+      "status": "HEALTHY",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.986Z"
+    },
+    {
+      "id": "rksayyzFqS",
+      "pondId": "PND-002",
+      "name": "Chinna Eri",
+      "location": "Sivaganga Road",
+      "latitude": 9.8433,
+      "longitude": 78.4809,
+      "district": "Sivaganga",
+      "state": "Tamil Nadu",
+      "panchayat": "Sivaganga Panchayat",
+      "pondType": "Village Pond",
+      "responsibleAuthority": "Panchayat Water Committee",
+      "installationDate": "2026-02-01",
+      "healthScore": 92,
+      "status": "HEALTHY",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.986Z"
+    },
+    {
+      "id": "JvdwxZNsQ4",
+      "pondId": "PND-003",
+      "name": "Vellai Kulam",
+      "location": "Melur Taluk",
+      "latitude": 10.0356,
+      "longitude": 78.3378,
+      "district": "Madurai",
+      "state": "Tamil Nadu",
+      "panchayat": "Melur Panchayat",
+      "pondType": "Irrigation Tank",
+      "responsibleAuthority": "ULB Sanitation Wing",
+      "installationDate": "2026-02-01",
+      "healthScore": 94,
+      "status": "HEALTHY",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.986Z"
+    },
+    {
+      "id": "TKiucuaTKB",
+      "pondId": "PND-004",
+      "name": "Rajakulam",
+      "location": "Thanjavur Town",
+      "latitude": 10.787,
+      "longitude": 79.1378,
+      "district": "Thanjavur",
+      "state": "Tamil Nadu",
+      "panchayat": "Thanjavur Municipality",
+      "pondType": "Temple Pond",
+      "responsibleAuthority": "District Water Board",
+      "installationDate": "2026-02-01",
+      "healthScore": 53,
+      "status": "CRITICAL",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.987Z"
+    },
+    {
+      "id": "3RQElk99Rg",
+      "pondId": "PND-005",
+      "name": "Karuppan Eri",
+      "location": "Trichy Bypass",
+      "latitude": 10.7905,
+      "longitude": 78.7047,
+      "district": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "panchayat": "Tiruchirappalli Corporation",
+      "pondType": "Urban Pond",
+      "responsibleAuthority": "Madurai Corporation - Env. Cell",
+      "installationDate": "2026-02-01",
+      "healthScore": 53,
+      "status": "CRITICAL",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.987Z"
+    },
+    {
+      "id": "MkmAgjP3GQ",
+      "pondId": "PND-006",
+      "name": "Then Kulam",
+      "location": "Theni District Rd",
+      "latitude": 10.0104,
+      "longitude": 77.4768,
+      "district": "Theni",
+      "state": "Tamil Nadu",
+      "panchayat": "Theni Panchayat",
+      "pondType": "Village Pond",
+      "responsibleAuthority": "Panchayat Water Committee",
+      "installationDate": "2026-02-01",
+      "healthScore": 94,
+      "status": "HEALTHY",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.987Z"
+    },
+    {
+      "id": "jSTORqeIpT",
+      "pondId": "PND-007",
+      "name": "Sengulam",
+      "location": "Ramanathapuram",
+      "latitude": 9.3639,
+      "longitude": 78.8395,
+      "district": "Ramanathapuram",
+      "state": "Tamil Nadu",
+      "panchayat": "Ramanathapuram ULB",
+      "pondType": "Irrigation Tank",
+      "responsibleAuthority": "ULB Sanitation Wing",
+      "installationDate": "2026-02-01",
+      "healthScore": 58,
+      "status": "CRITICAL",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.987Z"
+    },
+    {
+      "id": "KFS7zVgSAY",
+      "pondId": "PND-008",
+      "name": "Nila Kulam",
+      "location": "Dindigul Fort Rd",
+      "latitude": 10.3624,
+      "longitude": 77.9695,
+      "district": "Dindigul",
+      "state": "Tamil Nadu",
+      "panchayat": "Dindigul Municipality",
+      "pondType": "Urban Pond",
+      "responsibleAuthority": "District Water Board",
+      "installationDate": "2026-02-01",
+      "healthScore": 21,
+      "status": "CRITICAL",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 5,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "FAIR",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.987Z"
+    },
+    {
+      "id": "47pmwruab5",
+      "pondId": "PND-009",
+      "name": "Pon Eri",
+      "location": "Virudhunagar",
+      "latitude": 9.5851,
+      "longitude": 77.9581,
+      "district": "Virudhunagar",
+      "state": "Tamil Nadu",
+      "panchayat": "Virudhunagar Panchayat",
+      "pondType": "Village Pond",
+      "responsibleAuthority": "Madurai Corporation - Env. Cell",
+      "installationDate": "2026-02-01",
+      "healthScore": 93,
+      "status": "HEALTHY",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.988Z"
+    },
+    {
+      "id": "0fi7X-cwCB",
+      "pondId": "PND-010",
+      "name": "Then Then Eri",
+      "location": "Sivakasi Road",
+      "latitude": 9.4491,
+      "longitude": 77.7973,
+      "district": "Virudhunagar",
+      "state": "Tamil Nadu",
+      "panchayat": "Sivakasi ULB",
+      "pondType": "Temple Pond",
+      "responsibleAuthority": "Panchayat Water Committee",
+      "installationDate": "2026-02-01",
+      "healthScore": 57,
+      "status": "CRITICAL",
+      "device": {
+        "esp32": "ONLINE",
+        "sensorsOnline": 6,
+        "sensorsTotal": 6,
+        "camera": "ONLINE",
+        "connectivity": "GOOD",
+        "lastSync": "3:46:05 pm"
+      },
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-08-19T10:16:05.988Z"
+    }
+  ],
+  "sensor_readings": [
+    {
+      "id": "mgLbYNGuXt",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-15T04:16:05.912Z",
+      "ph": 7.36,
+      "turbidity": 9,
+      "temperature": 26.86,
+      "dissolvedOxygen": 7.14,
+      "ecTds": 398,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "LKT0ozMu-x",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-15T10:16:05.912Z",
+      "ph": 7.42,
+      "turbidity": 11,
+      "temperature": 26.81,
+      "dissolvedOxygen": 7.16,
+      "ecTds": 466,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "nSxL0P50-u",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-15T16:16:05.912Z",
+      "ph": 7.4,
+      "turbidity": 10,
+      "temperature": 28.02,
+      "dissolvedOxygen": 6.57,
+      "ecTds": 404,
+      "waterLevel": 2.83
+    },
+    {
+      "id": "oACZmiHBNw",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-15T22:16:05.912Z",
+      "ph": 7.07,
+      "turbidity": 12,
+      "temperature": 28.48,
+      "dissolvedOxygen": 6.46,
+      "ecTds": 449,
+      "waterLevel": 2.72
+    },
+    {
+      "id": "KMSzdVvimp",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-16T04:16:05.912Z",
+      "ph": 7.11,
+      "turbidity": 12,
+      "temperature": 26.72,
+      "dissolvedOxygen": 6.87,
+      "ecTds": 407,
+      "waterLevel": 2.95
+    },
+    {
+      "id": "VXUIEBh7E0",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-16T10:16:05.912Z",
+      "ph": 7.36,
+      "turbidity": 13,
+      "temperature": 27.76,
+      "dissolvedOxygen": 6.95,
+      "ecTds": 436,
+      "waterLevel": 2.67
+    },
+    {
+      "id": "oT_seU4Z33",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-16T16:16:05.912Z",
+      "ph": 7.07,
+      "turbidity": 19,
+      "temperature": 28.06,
+      "dissolvedOxygen": 6.81,
+      "ecTds": 456,
+      "waterLevel": 2.68
+    },
+    {
+      "id": "CRPWnoSFYV",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-16T22:16:05.912Z",
+      "ph": 7.34,
+      "turbidity": 15,
+      "temperature": 26.81,
+      "dissolvedOxygen": 6.92,
+      "ecTds": 383,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "IV17qWn_gK",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-17T04:16:05.912Z",
+      "ph": 7.04,
+      "turbidity": 18,
+      "temperature": 27.34,
+      "dissolvedOxygen": 7.11,
+      "ecTds": 373,
+      "waterLevel": 2.66
+    },
+    {
+      "id": "xjY20MiL7l",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-17T10:16:05.912Z",
+      "ph": 7.45,
+      "turbidity": 20,
+      "temperature": 28.06,
+      "dissolvedOxygen": 7.03,
+      "ecTds": 407,
+      "waterLevel": 2.77
+    },
+    {
+      "id": "ZDKNA6COi2",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-17T16:16:05.912Z",
+      "ph": 7.05,
+      "turbidity": 16,
+      "temperature": 27.21,
+      "dissolvedOxygen": 6.78,
+      "ecTds": 475,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "Yp34BLSnnL",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-17T22:16:05.912Z",
+      "ph": 7.43,
+      "turbidity": 18,
+      "temperature": 27.63,
+      "dissolvedOxygen": 6.86,
+      "ecTds": 385,
+      "waterLevel": 2.91
+    },
+    {
+      "id": "MK6rnY2dGT",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-18T04:16:05.912Z",
+      "ph": 7.43,
+      "turbidity": 19,
+      "temperature": 27.5,
+      "dissolvedOxygen": 7.03,
+      "ecTds": 455,
+      "waterLevel": 2.92
+    },
+    {
+      "id": "UE-SF_fuX3",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-18T10:16:05.912Z",
+      "ph": 7.13,
+      "turbidity": 17,
+      "temperature": 28.13,
+      "dissolvedOxygen": 7,
+      "ecTds": 452,
+      "waterLevel": 2.78
+    },
+    {
+      "id": "3f3nVzrmOK",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-18T16:16:05.912Z",
+      "ph": 7.04,
+      "turbidity": 16,
+      "temperature": 27.03,
+      "dissolvedOxygen": 6.94,
+      "ecTds": 434,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "jIQq3SCO_d",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-18T22:16:05.912Z",
+      "ph": 7.44,
+      "turbidity": 17,
+      "temperature": 27.6,
+      "dissolvedOxygen": 7.13,
+      "ecTds": 455,
+      "waterLevel": 2.86
+    },
+    {
+      "id": "KSZdQ7dXh8",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-19T04:16:05.912Z",
+      "ph": 7.34,
+      "turbidity": 15,
+      "temperature": 28.59,
+      "dissolvedOxygen": 7.14,
+      "ecTds": 479,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "m_p9NsXvOb",
+      "pondId": "PND-001",
+      "timestamp": "2026-08-19T10:16:05.912Z",
+      "ph": 7.04,
+      "turbidity": 19,
+      "temperature": 28.07,
+      "dissolvedOxygen": 7.07,
+      "ecTds": 453,
+      "waterLevel": 2.92
+    },
+    {
+      "id": "ePLXjTerPi",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-15T04:16:05.986Z",
+      "ph": 7.2,
+      "turbidity": 13,
+      "temperature": 26.84,
+      "dissolvedOxygen": 6.44,
+      "ecTds": 423,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "G64gGL2icC",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-15T10:16:05.986Z",
+      "ph": 7.24,
+      "turbidity": 12,
+      "temperature": 26.69,
+      "dissolvedOxygen": 6.83,
+      "ecTds": 372,
+      "waterLevel": 2.78
+    },
+    {
+      "id": "6KYKXKPkdT",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-15T16:16:05.986Z",
+      "ph": 7.36,
+      "turbidity": 11,
+      "temperature": 28.24,
+      "dissolvedOxygen": 6.95,
+      "ecTds": 438,
+      "waterLevel": 2.83
+    },
+    {
+      "id": "oEw1XKJVW0",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-15T22:16:05.986Z",
+      "ph": 7.31,
+      "turbidity": 17,
+      "temperature": 27.19,
+      "dissolvedOxygen": 6.59,
+      "ecTds": 403,
+      "waterLevel": 2.95
+    },
+    {
+      "id": "CcjeOV-PgH",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-16T04:16:05.986Z",
+      "ph": 7.16,
+      "turbidity": 20,
+      "temperature": 27.97,
+      "dissolvedOxygen": 6.99,
+      "ecTds": 456,
+      "waterLevel": 2.7
+    },
+    {
+      "id": "eSyfyxCDSh",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-16T10:16:05.986Z",
+      "ph": 7.26,
+      "turbidity": 12,
+      "temperature": 27.15,
+      "dissolvedOxygen": 6.49,
+      "ecTds": 422,
+      "waterLevel": 2.82
+    },
+    {
+      "id": "vTKPLjRdNM",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-16T16:16:05.986Z",
+      "ph": 7.23,
+      "turbidity": 9,
+      "temperature": 27.63,
+      "dissolvedOxygen": 7.05,
+      "ecTds": 440,
+      "waterLevel": 2.89
+    },
+    {
+      "id": "9rqF_g2cih",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-16T22:16:05.986Z",
+      "ph": 7.2,
+      "turbidity": 19,
+      "temperature": 26.96,
+      "dissolvedOxygen": 6.81,
+      "ecTds": 378,
+      "waterLevel": 2.81
+    },
+    {
+      "id": "U6fxgUVK4Y",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-17T04:16:05.986Z",
+      "ph": 7.27,
+      "turbidity": 8,
+      "temperature": 27.14,
+      "dissolvedOxygen": 7.13,
+      "ecTds": 453,
+      "waterLevel": 2.66
+    },
+    {
+      "id": "M53I8lNqP6",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-17T10:16:05.986Z",
+      "ph": 7.35,
+      "turbidity": 10,
+      "temperature": 26.73,
+      "dissolvedOxygen": 6.66,
+      "ecTds": 403,
+      "waterLevel": 2.91
+    },
+    {
+      "id": "tdG1H7xAyC",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-17T16:16:05.986Z",
+      "ph": 7.23,
+      "turbidity": 18,
+      "temperature": 28.28,
+      "dissolvedOxygen": 6.66,
+      "ecTds": 381,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "zImOJyBmeb",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-17T22:16:05.986Z",
+      "ph": 7.23,
+      "turbidity": 14,
+      "temperature": 28.05,
+      "dissolvedOxygen": 6.48,
+      "ecTds": 458,
+      "waterLevel": 2.88
+    },
+    {
+      "id": "R9AlLAHZ1x",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-18T04:16:05.986Z",
+      "ph": 7.41,
+      "turbidity": 14,
+      "temperature": 26.53,
+      "dissolvedOxygen": 6.98,
+      "ecTds": 423,
+      "waterLevel": 2.85
+    },
+    {
+      "id": "F0PZW8q4YF",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-18T10:16:05.986Z",
+      "ph": 7.1,
+      "turbidity": 12,
+      "temperature": 26.7,
+      "dissolvedOxygen": 6.72,
+      "ecTds": 371,
+      "waterLevel": 2.68
+    },
+    {
+      "id": "KKNUT4qYua",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-18T16:16:05.986Z",
+      "ph": 7.44,
+      "turbidity": 15,
+      "temperature": 27.61,
+      "dissolvedOxygen": 6.69,
+      "ecTds": 461,
+      "waterLevel": 2.7
+    },
+    {
+      "id": "61NeoO-9Vl",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-18T22:16:05.986Z",
+      "ph": 7.21,
+      "turbidity": 14,
+      "temperature": 27.75,
+      "dissolvedOxygen": 6.42,
+      "ecTds": 398,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "tGb0cfVBbY",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-19T04:16:05.986Z",
+      "ph": 7.03,
+      "turbidity": 15,
+      "temperature": 27.75,
+      "dissolvedOxygen": 6.46,
+      "ecTds": 378,
+      "waterLevel": 2.76
+    },
+    {
+      "id": "wNchXrEWWf",
+      "pondId": "PND-002",
+      "timestamp": "2026-08-19T10:16:05.986Z",
+      "ph": 7.41,
+      "turbidity": 17,
+      "temperature": 28,
+      "dissolvedOxygen": 6.62,
+      "ecTds": 450,
+      "waterLevel": 2.7
+    },
+    {
+      "id": "krCzKJ49ig",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-15T04:16:05.986Z",
+      "ph": 7.31,
+      "turbidity": 11,
+      "temperature": 26.36,
+      "dissolvedOxygen": 7.09,
+      "ecTds": 409,
+      "waterLevel": 2.74
+    },
+    {
+      "id": "GVLN_lhmsa",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-15T10:16:05.986Z",
+      "ph": 6.96,
+      "turbidity": 12,
+      "temperature": 26.86,
+      "dissolvedOxygen": 6.41,
+      "ecTds": 393,
+      "waterLevel": 2.82
+    },
+    {
+      "id": "06lNFJC1rE",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-15T16:16:05.986Z",
+      "ph": 7.32,
+      "turbidity": 15,
+      "temperature": 27.12,
+      "dissolvedOxygen": 6.46,
+      "ecTds": 463,
+      "waterLevel": 2.92
+    },
+    {
+      "id": "WDhAQETURn",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-15T22:16:05.986Z",
+      "ph": 7.4,
+      "turbidity": 19,
+      "temperature": 27.57,
+      "dissolvedOxygen": 7.14,
+      "ecTds": 397,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "8tT9j2AYnY",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-16T04:16:05.986Z",
+      "ph": 7.05,
+      "turbidity": 13,
+      "temperature": 27.82,
+      "dissolvedOxygen": 6.51,
+      "ecTds": 425,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "1MYI_IssQ6",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-16T10:16:05.986Z",
+      "ph": 7.03,
+      "turbidity": 16,
+      "temperature": 28.65,
+      "dissolvedOxygen": 6.59,
+      "ecTds": 441,
+      "waterLevel": 2.65
+    },
+    {
+      "id": "wxz7Qp8FOM",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-16T16:16:05.986Z",
+      "ph": 7.19,
+      "turbidity": 14,
+      "temperature": 27.9,
+      "dissolvedOxygen": 7.01,
+      "ecTds": 377,
+      "waterLevel": 2.82
+    },
+    {
+      "id": "fZ_RagIJeZ",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-16T22:16:05.986Z",
+      "ph": 7.23,
+      "turbidity": 11,
+      "temperature": 27.2,
+      "dissolvedOxygen": 6.44,
+      "ecTds": 417,
+      "waterLevel": 2.73
+    },
+    {
+      "id": "A31dIjTcH7",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-17T04:16:05.986Z",
+      "ph": 7.36,
+      "turbidity": 18,
+      "temperature": 26.97,
+      "dissolvedOxygen": 6.81,
+      "ecTds": 466,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "1lBtEcC5K3",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-17T10:16:05.986Z",
+      "ph": 7.04,
+      "turbidity": 17,
+      "temperature": 27.84,
+      "dissolvedOxygen": 7.08,
+      "ecTds": 369,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "qb6jPubL6x",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-17T16:16:05.986Z",
+      "ph": 6.98,
+      "turbidity": 11,
+      "temperature": 28.1,
+      "dissolvedOxygen": 7.11,
+      "ecTds": 447,
+      "waterLevel": 2.73
+    },
+    {
+      "id": "3ARZ08cXIY",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-17T22:16:05.986Z",
+      "ph": 7,
+      "turbidity": 16,
+      "temperature": 28.2,
+      "dissolvedOxygen": 6.51,
+      "ecTds": 462,
+      "waterLevel": 2.71
+    },
+    {
+      "id": "ck7OfyvmyD",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-18T04:16:05.986Z",
+      "ph": 7,
+      "turbidity": 10,
+      "temperature": 27.31,
+      "dissolvedOxygen": 7.16,
+      "ecTds": 408,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "4W99dMdC_S",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-18T10:16:05.986Z",
+      "ph": 6.97,
+      "turbidity": 9,
+      "temperature": 28.05,
+      "dissolvedOxygen": 6.78,
+      "ecTds": 401,
+      "waterLevel": 2.7
+    },
+    {
+      "id": "ZgxIgXyRRC",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-18T16:16:05.986Z",
+      "ph": 6.96,
+      "turbidity": 11,
+      "temperature": 27.12,
+      "dissolvedOxygen": 7.18,
+      "ecTds": 365,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "vCVIaQ-Hby",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-18T22:16:05.986Z",
+      "ph": 7.22,
+      "turbidity": 20,
+      "temperature": 27.28,
+      "dissolvedOxygen": 6.44,
+      "ecTds": 410,
+      "waterLevel": 2.74
+    },
+    {
+      "id": "O7awGiEPmu",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-19T04:16:05.986Z",
+      "ph": 7.13,
+      "turbidity": 13,
+      "temperature": 28.34,
+      "dissolvedOxygen": 6.53,
+      "ecTds": 469,
+      "waterLevel": 2.68
+    },
+    {
+      "id": "ReZbbwDEme",
+      "pondId": "PND-003",
+      "timestamp": "2026-08-19T10:16:05.986Z",
+      "ph": 7.02,
+      "turbidity": 14,
+      "temperature": 26.4,
+      "dissolvedOxygen": 7.14,
+      "ecTds": 442,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "BdxO7UgjCN",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-15T04:16:05.986Z",
+      "ph": 6.84,
+      "turbidity": 46,
+      "temperature": 29.57,
+      "dissolvedOxygen": 4.95,
+      "ecTds": 749,
+      "waterLevel": 1.73
+    },
+    {
+      "id": "garqG-IT9J",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-15T10:16:05.986Z",
+      "ph": 6.85,
+      "turbidity": 38,
+      "temperature": 28.89,
+      "dissolvedOxygen": 4.67,
+      "ecTds": 725,
+      "waterLevel": 1.73
+    },
+    {
+      "id": "y8ZCMvoWkU",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-15T16:16:05.986Z",
+      "ph": 6.93,
+      "turbidity": 45,
+      "temperature": 30.53,
+      "dissolvedOxygen": 4.7,
+      "ecTds": 795,
+      "waterLevel": 1.68
+    },
+    {
+      "id": "YtTRr3tooX",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-15T22:16:05.986Z",
+      "ph": 6.88,
+      "turbidity": 47,
+      "temperature": 28.81,
+      "dissolvedOxygen": 4.47,
+      "ecTds": 742,
+      "waterLevel": 1.71
+    },
+    {
+      "id": "hsENHFTOq1",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-16T04:16:05.986Z",
+      "ph": 6.94,
+      "turbidity": 46,
+      "temperature": 28.85,
+      "dissolvedOxygen": 4.65,
+      "ecTds": 754,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "9RX2_2jhSP",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-16T10:16:05.986Z",
+      "ph": 6.75,
+      "turbidity": 47,
+      "temperature": 30.37,
+      "dissolvedOxygen": 4.56,
+      "ecTds": 765,
+      "waterLevel": 1.61
+    },
+    {
+      "id": "ACtOD6hR5y",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-16T16:16:05.986Z",
+      "ph": 6.91,
+      "turbidity": 44,
+      "temperature": 29.47,
+      "dissolvedOxygen": 4.61,
+      "ecTds": 734,
+      "waterLevel": 1.6
+    },
+    {
+      "id": "y_LixqctW1",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-16T22:16:05.986Z",
+      "ph": 6.67,
+      "turbidity": 37,
+      "temperature": 29.78,
+      "dissolvedOxygen": 4.35,
+      "ecTds": 756,
+      "waterLevel": 1.68
+    },
+    {
+      "id": "QA7y1hYkFo",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-17T04:16:05.986Z",
+      "ph": 6.62,
+      "turbidity": 47,
+      "temperature": 29.99,
+      "dissolvedOxygen": 5,
+      "ecTds": 792,
+      "waterLevel": 1.65
+    },
+    {
+      "id": "9CLmawox5q",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-17T10:16:05.986Z",
+      "ph": 6.62,
+      "turbidity": 41,
+      "temperature": 29.09,
+      "dissolvedOxygen": 4.34,
+      "ecTds": 832,
+      "waterLevel": 1.51
+    },
+    {
+      "id": "a_lfIjixeY",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-17T16:16:05.986Z",
+      "ph": 6.82,
+      "turbidity": 39,
+      "temperature": 29.11,
+      "dissolvedOxygen": 4.39,
+      "ecTds": 741,
+      "waterLevel": 1.56
+    },
+    {
+      "id": "JgGyA4psB-",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-17T22:16:05.986Z",
+      "ph": 6.75,
+      "turbidity": 44,
+      "temperature": 29.15,
+      "dissolvedOxygen": 4.91,
+      "ecTds": 802,
+      "waterLevel": 1.63
+    },
+    {
+      "id": "Uqf1TWau34",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-18T04:16:05.986Z",
+      "ph": 6.71,
+      "turbidity": 47,
+      "temperature": 30.53,
+      "dissolvedOxygen": 4.72,
+      "ecTds": 733,
+      "waterLevel": 1.61
+    },
+    {
+      "id": "jI3j5ZegIE",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-18T10:16:05.986Z",
+      "ph": 6.59,
+      "turbidity": 45,
+      "temperature": 29.95,
+      "dissolvedOxygen": 4.34,
+      "ecTds": 751,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "tfUN_d6ihd",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-18T16:16:05.986Z",
+      "ph": 6.47,
+      "turbidity": 38,
+      "temperature": 28.5,
+      "dissolvedOxygen": 4.56,
+      "ecTds": 763,
+      "waterLevel": 1.7
+    },
+    {
+      "id": "k9usESJT96",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-18T22:16:05.986Z",
+      "ph": 6.77,
+      "turbidity": 38,
+      "temperature": 28.8,
+      "dissolvedOxygen": 4.95,
+      "ecTds": 745,
+      "waterLevel": 1.65
+    },
+    {
+      "id": "62Rzi7rPMA",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-19T04:16:05.986Z",
+      "ph": 6.83,
+      "turbidity": 40,
+      "temperature": 29.17,
+      "dissolvedOxygen": 5,
+      "ecTds": 734,
+      "waterLevel": 1.69
+    },
+    {
+      "id": "Jr_kWHlipb",
+      "pondId": "PND-004",
+      "timestamp": "2026-08-19T10:16:05.986Z",
+      "ph": 6.46,
+      "turbidity": 43,
+      "temperature": 30.55,
+      "dissolvedOxygen": 4.24,
+      "ecTds": 774,
+      "waterLevel": 1.62
+    },
+    {
+      "id": "huE3rDX31_",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-15T04:16:05.987Z",
+      "ph": 6.52,
+      "turbidity": 37,
+      "temperature": 30.01,
+      "dissolvedOxygen": 4.5,
+      "ecTds": 731,
+      "waterLevel": 1.68
+    },
+    {
+      "id": "GIzsh4cXRa",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-15T10:16:05.987Z",
+      "ph": 6.89,
+      "turbidity": 42,
+      "temperature": 30.2,
+      "dissolvedOxygen": 4.86,
+      "ecTds": 823,
+      "waterLevel": 1.55
+    },
+    {
+      "id": "0A9vjI2h1o",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-15T16:16:05.987Z",
+      "ph": 6.65,
+      "turbidity": 42,
+      "temperature": 29.8,
+      "dissolvedOxygen": 4.51,
+      "ecTds": 730,
+      "waterLevel": 1.56
+    },
+    {
+      "id": "yuYmLkzVIV",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-15T22:16:05.987Z",
+      "ph": 6.93,
+      "turbidity": 38,
+      "temperature": 29.61,
+      "dissolvedOxygen": 4.32,
+      "ecTds": 819,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "kUEiTrJTQp",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-16T04:16:05.987Z",
+      "ph": 6.62,
+      "turbidity": 46,
+      "temperature": 29.83,
+      "dissolvedOxygen": 4.48,
+      "ecTds": 776,
+      "waterLevel": 1.52
+    },
+    {
+      "id": "2q1RBuSTS0",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-16T10:16:05.987Z",
+      "ph": 6.88,
+      "turbidity": 43,
+      "temperature": 30.67,
+      "dissolvedOxygen": 4.79,
+      "ecTds": 732,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "n_mdh1-I97",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-16T16:16:05.987Z",
+      "ph": 6.53,
+      "turbidity": 39,
+      "temperature": 29.22,
+      "dissolvedOxygen": 4.61,
+      "ecTds": 797,
+      "waterLevel": 1.46
+    },
+    {
+      "id": "fD--KsYAqi",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-16T22:16:05.987Z",
+      "ph": 6.68,
+      "turbidity": 48,
+      "temperature": 29.35,
+      "dissolvedOxygen": 4.47,
+      "ecTds": 829,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "LBBISyrYdN",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-17T04:16:05.987Z",
+      "ph": 6.47,
+      "turbidity": 41,
+      "temperature": 29.84,
+      "dissolvedOxygen": 4.94,
+      "ecTds": 775,
+      "waterLevel": 1.47
+    },
+    {
+      "id": "bV6ifv1Nm7",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-17T10:16:05.987Z",
+      "ph": 6.89,
+      "turbidity": 38,
+      "temperature": 30.57,
+      "dissolvedOxygen": 4.47,
+      "ecTds": 762,
+      "waterLevel": 1.5
+    },
+    {
+      "id": "WkYwewpuIY",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-17T16:16:05.987Z",
+      "ph": 6.48,
+      "turbidity": 42,
+      "temperature": 29.19,
+      "dissolvedOxygen": 4.51,
+      "ecTds": 827,
+      "waterLevel": 1.46
+    },
+    {
+      "id": "uH9c36u0Ic",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-17T22:16:05.987Z",
+      "ph": 6.52,
+      "turbidity": 43,
+      "temperature": 28.84,
+      "dissolvedOxygen": 4.86,
+      "ecTds": 804,
+      "waterLevel": 1.68
+    },
+    {
+      "id": "icpbt_VCMH",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-18T04:16:05.987Z",
+      "ph": 6.62,
+      "turbidity": 46,
+      "temperature": 28.57,
+      "dissolvedOxygen": 4.3,
+      "ecTds": 744,
+      "waterLevel": 1.51
+    },
+    {
+      "id": "0iPsaKtjAn",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-18T10:16:05.987Z",
+      "ph": 6.63,
+      "turbidity": 37,
+      "temperature": 30.23,
+      "dissolvedOxygen": 4.95,
+      "ecTds": 740,
+      "waterLevel": 1.64
+    },
+    {
+      "id": "pQHtn9Q2Rp",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-18T16:16:05.987Z",
+      "ph": 6.9,
+      "turbidity": 39,
+      "temperature": 29.98,
+      "dissolvedOxygen": 4.87,
+      "ecTds": 729,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "gBvoa8PjCc",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-18T22:16:05.987Z",
+      "ph": 6.77,
+      "turbidity": 40,
+      "temperature": 30.58,
+      "dissolvedOxygen": 4.46,
+      "ecTds": 786,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "GOxmZ5-W0Q",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-19T04:16:05.987Z",
+      "ph": 6.89,
+      "turbidity": 39,
+      "temperature": 29.84,
+      "dissolvedOxygen": 4.6,
+      "ecTds": 749,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "9BgUUN8Xmf",
+      "pondId": "PND-005",
+      "timestamp": "2026-08-19T10:16:05.987Z",
+      "ph": 6.47,
+      "turbidity": 48,
+      "temperature": 30,
+      "dissolvedOxygen": 4.6,
+      "ecTds": 779,
+      "waterLevel": 1.49
+    },
+    {
+      "id": "GH8FyDNTVu",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-15T04:16:05.987Z",
+      "ph": 7.01,
+      "turbidity": 10,
+      "temperature": 28.41,
+      "dissolvedOxygen": 6.54,
+      "ecTds": 440,
+      "waterLevel": 2.73
+    },
+    {
+      "id": "BxOPiytE1T",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-15T10:16:05.987Z",
+      "ph": 7.01,
+      "turbidity": 12,
+      "temperature": 28.57,
+      "dissolvedOxygen": 6.79,
+      "ecTds": 394,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "kb_OT5mrDU",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-15T16:16:05.987Z",
+      "ph": 7.24,
+      "turbidity": 18,
+      "temperature": 27.93,
+      "dissolvedOxygen": 6.53,
+      "ecTds": 474,
+      "waterLevel": 2.76
+    },
+    {
+      "id": "NeBgoELV4C",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-15T22:16:05.987Z",
+      "ph": 7.39,
+      "turbidity": 14,
+      "temperature": 26.84,
+      "dissolvedOxygen": 7.04,
+      "ecTds": 423,
+      "waterLevel": 2.77
+    },
+    {
+      "id": "2_mClhOScb",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-16T04:16:05.987Z",
+      "ph": 7.11,
+      "turbidity": 13,
+      "temperature": 27.4,
+      "dissolvedOxygen": 7.18,
+      "ecTds": 450,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "YYXmojX-6M",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-16T10:16:05.987Z",
+      "ph": 7.05,
+      "turbidity": 11,
+      "temperature": 26.56,
+      "dissolvedOxygen": 7.03,
+      "ecTds": 378,
+      "waterLevel": 2.8
+    },
+    {
+      "id": "hUqO1DzH49",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-16T16:16:05.987Z",
+      "ph": 6.99,
+      "turbidity": 10,
+      "temperature": 26.5,
+      "dissolvedOxygen": 6.86,
+      "ecTds": 372,
+      "waterLevel": 2.69
+    },
+    {
+      "id": "HopULBSy47",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-16T22:16:05.987Z",
+      "ph": 7.05,
+      "turbidity": 13,
+      "temperature": 27.55,
+      "dissolvedOxygen": 6.5,
+      "ecTds": 431,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "lfnYXH07q_",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-17T04:16:05.987Z",
+      "ph": 7.24,
+      "turbidity": 9,
+      "temperature": 27.79,
+      "dissolvedOxygen": 6.65,
+      "ecTds": 456,
+      "waterLevel": 2.9
+    },
+    {
+      "id": "eCMgS63D9k",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-17T10:16:05.987Z",
+      "ph": 7.15,
+      "turbidity": 13,
+      "temperature": 26.85,
+      "dissolvedOxygen": 6.49,
+      "ecTds": 431,
+      "waterLevel": 2.88
+    },
+    {
+      "id": "NM2tfcH3nc",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-17T16:16:05.987Z",
+      "ph": 7.31,
+      "turbidity": 13,
+      "temperature": 28.58,
+      "dissolvedOxygen": 7.15,
+      "ecTds": 392,
+      "waterLevel": 2.72
+    },
+    {
+      "id": "PKDmQQxHsk",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-17T22:16:05.987Z",
+      "ph": 7.23,
+      "turbidity": 12,
+      "temperature": 27.35,
+      "dissolvedOxygen": 6.48,
+      "ecTds": 472,
+      "waterLevel": 2.91
+    },
+    {
+      "id": "zY_ydSB4a-",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-18T04:16:05.987Z",
+      "ph": 7.16,
+      "turbidity": 9,
+      "temperature": 26.31,
+      "dissolvedOxygen": 6.52,
+      "ecTds": 445,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "EeD_09DWmV",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-18T10:16:05.987Z",
+      "ph": 7.31,
+      "turbidity": 19,
+      "temperature": 28.47,
+      "dissolvedOxygen": 6.67,
+      "ecTds": 417,
+      "waterLevel": 2.76
+    },
+    {
+      "id": "X04SRWzWeB",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-18T16:16:05.987Z",
+      "ph": 7.26,
+      "turbidity": 16,
+      "temperature": 27.69,
+      "dissolvedOxygen": 7.03,
+      "ecTds": 454,
+      "waterLevel": 2.93
+    },
+    {
+      "id": "wnUKaQkKSP",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-18T22:16:05.987Z",
+      "ph": 7.22,
+      "turbidity": 14,
+      "temperature": 26.76,
+      "dissolvedOxygen": 6.58,
+      "ecTds": 423,
+      "waterLevel": 2.82
+    },
+    {
+      "id": "MMHfimcUR3",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-19T04:16:05.987Z",
+      "ph": 7.16,
+      "turbidity": 14,
+      "temperature": 27.32,
+      "dissolvedOxygen": 6.49,
+      "ecTds": 447,
+      "waterLevel": 2.78
+    },
+    {
+      "id": "tzX2qU4xK7",
+      "pondId": "PND-006",
+      "timestamp": "2026-08-19T10:16:05.987Z",
+      "ph": 7.14,
+      "turbidity": 12,
+      "temperature": 26.57,
+      "dissolvedOxygen": 6.81,
+      "ecTds": 464,
+      "waterLevel": 2.71
+    },
+    {
+      "id": "08nD5stc0u",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-15T04:16:05.987Z",
+      "ph": 6.56,
+      "turbidity": 43,
+      "temperature": 29.85,
+      "dissolvedOxygen": 4.47,
+      "ecTds": 793,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "Vwfd-RVusc",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-15T10:16:05.987Z",
+      "ph": 6.84,
+      "turbidity": 38,
+      "temperature": 28.76,
+      "dissolvedOxygen": 4.7,
+      "ecTds": 752,
+      "waterLevel": 1.63
+    },
+    {
+      "id": "y7MIomZA69",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-15T16:16:05.987Z",
+      "ph": 6.52,
+      "turbidity": 44,
+      "temperature": 28.47,
+      "dissolvedOxygen": 4.85,
+      "ecTds": 835,
+      "waterLevel": 1.59
+    },
+    {
+      "id": "E6ObkmsceC",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-15T22:16:05.987Z",
+      "ph": 6.69,
+      "turbidity": 41,
+      "temperature": 29.52,
+      "dissolvedOxygen": 4.96,
+      "ecTds": 815,
+      "waterLevel": 1.72
+    },
+    {
+      "id": "pdDd_GV1Qt",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-16T04:16:05.987Z",
+      "ph": 6.8,
+      "turbidity": 45,
+      "temperature": 29.06,
+      "dissolvedOxygen": 4.31,
+      "ecTds": 797,
+      "waterLevel": 1.73
+    },
+    {
+      "id": "Wy8Q2sX4Le",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-16T10:16:05.987Z",
+      "ph": 6.78,
+      "turbidity": 45,
+      "temperature": 29.42,
+      "dissolvedOxygen": 4.91,
+      "ecTds": 752,
+      "waterLevel": 1.69
+    },
+    {
+      "id": "pB1jhk1WYm",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-16T16:16:05.987Z",
+      "ph": 6.81,
+      "turbidity": 45,
+      "temperature": 30.13,
+      "dissolvedOxygen": 4.36,
+      "ecTds": 747,
+      "waterLevel": 1.45
+    },
+    {
+      "id": "jwXg39WHlH",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-16T22:16:05.987Z",
+      "ph": 6.64,
+      "turbidity": 41,
+      "temperature": 28.77,
+      "dissolvedOxygen": 4.84,
+      "ecTds": 812,
+      "waterLevel": 1.64
+    },
+    {
+      "id": "qsYGn8XJ1A",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-17T04:16:05.987Z",
+      "ph": 6.63,
+      "turbidity": 47,
+      "temperature": 28.49,
+      "dissolvedOxygen": 4.57,
+      "ecTds": 722,
+      "waterLevel": 1.52
+    },
+    {
+      "id": "GLojOGd_gg",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-17T10:16:05.987Z",
+      "ph": 6.62,
+      "turbidity": 47,
+      "temperature": 29.65,
+      "dissolvedOxygen": 4.3,
+      "ecTds": 804,
+      "waterLevel": 1.7
+    },
+    {
+      "id": "jp5KbNUmw0",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-17T16:16:05.987Z",
+      "ph": 6.8,
+      "turbidity": 46,
+      "temperature": 29.61,
+      "dissolvedOxygen": 4.58,
+      "ecTds": 727,
+      "waterLevel": 1.48
+    },
+    {
+      "id": "x5_nUhjyag",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-17T22:16:05.987Z",
+      "ph": 6.84,
+      "turbidity": 46,
+      "temperature": 29.36,
+      "dissolvedOxygen": 4.81,
+      "ecTds": 836,
+      "waterLevel": 1.67
+    },
+    {
+      "id": "TA8mdHcUEI",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-18T04:16:05.987Z",
+      "ph": 6.64,
+      "turbidity": 46,
+      "temperature": 30.09,
+      "dissolvedOxygen": 4.81,
+      "ecTds": 813,
+      "waterLevel": 1.67
+    },
+    {
+      "id": "nGoeGa8sZ9",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-18T10:16:05.987Z",
+      "ph": 6.79,
+      "turbidity": 40,
+      "temperature": 28.6,
+      "dissolvedOxygen": 4.53,
+      "ecTds": 729,
+      "waterLevel": 1.58
+    },
+    {
+      "id": "9ofWukya-C",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-18T16:16:05.987Z",
+      "ph": 6.49,
+      "turbidity": 40,
+      "temperature": 29.32,
+      "dissolvedOxygen": 4.35,
+      "ecTds": 732,
+      "waterLevel": 1.69
+    },
+    {
+      "id": "CH_HsPwx4-",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-18T22:16:05.987Z",
+      "ph": 6.68,
+      "turbidity": 39,
+      "temperature": 28.77,
+      "dissolvedOxygen": 4.4,
+      "ecTds": 779,
+      "waterLevel": 1.6
+    },
+    {
+      "id": "s4jfkc6VMe",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-19T04:16:05.987Z",
+      "ph": 6.5,
+      "turbidity": 44,
+      "temperature": 28.66,
+      "dissolvedOxygen": 4.87,
+      "ecTds": 792,
+      "waterLevel": 1.67
+    },
+    {
+      "id": "VNVxeokFhs",
+      "pondId": "PND-007",
+      "timestamp": "2026-08-19T10:16:05.987Z",
+      "ph": 6.59,
+      "turbidity": 48,
+      "temperature": 30.29,
+      "dissolvedOxygen": 4.98,
+      "ecTds": 798,
+      "waterLevel": 1.7
+    },
+    {
+      "id": "-US0zAdR9F",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-15T04:16:05.987Z",
+      "ph": 6.27,
+      "turbidity": 74,
+      "temperature": 31.66,
+      "dissolvedOxygen": 2.19,
+      "ecTds": 1412,
+      "waterLevel": 0.81
+    },
+    {
+      "id": "0eLgpVtWDo",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-15T10:16:05.987Z",
+      "ph": 6.07,
+      "turbidity": 74,
+      "temperature": 32.02,
+      "dissolvedOxygen": 2.5,
+      "ecTds": 1469,
+      "waterLevel": 0.8
+    },
+    {
+      "id": "6ogA7iMBsZ",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-15T16:16:05.987Z",
+      "ph": 5.86,
+      "turbidity": 73,
+      "temperature": 31.11,
+      "dissolvedOxygen": 2.45,
+      "ecTds": 1507,
+      "waterLevel": 0.77
+    },
+    {
+      "id": "utJSJxNZqD",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-15T22:16:05.987Z",
+      "ph": 6.06,
+      "turbidity": 82,
+      "temperature": 31.25,
+      "dissolvedOxygen": 2.4,
+      "ecTds": 1413,
+      "waterLevel": 0.86
+    },
+    {
+      "id": "P0NYYg9RpQ",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-16T04:16:05.987Z",
+      "ph": 6.2,
+      "turbidity": 80,
+      "temperature": 31.15,
+      "dissolvedOxygen": 2.37,
+      "ecTds": 1485,
+      "waterLevel": 0.87
+    },
+    {
+      "id": "Mkk5ymUn4n",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-16T10:16:05.987Z",
+      "ph": 6,
+      "turbidity": 75,
+      "temperature": 30.4,
+      "dissolvedOxygen": 2.49,
+      "ecTds": 1420,
+      "waterLevel": 0.85
+    },
+    {
+      "id": "-240SFW1bq",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-16T16:16:05.987Z",
+      "ph": 6.15,
+      "turbidity": 76,
+      "temperature": 32.59,
+      "dissolvedOxygen": 2.76,
+      "ecTds": 1477,
+      "waterLevel": 0.91
+    },
+    {
+      "id": "KMAAQSvQXo",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-16T22:16:05.987Z",
+      "ph": 6.14,
+      "turbidity": 82,
+      "temperature": 31.5,
+      "dissolvedOxygen": 2.6,
+      "ecTds": 1413,
+      "waterLevel": 0.82
+    },
+    {
+      "id": "GGei1yaIfE",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-17T04:16:05.987Z",
+      "ph": 6.31,
+      "turbidity": 77,
+      "temperature": 32.36,
+      "dissolvedOxygen": 2.69,
+      "ecTds": 1496,
+      "waterLevel": 0.75
+    },
+    {
+      "id": "7-QJ9VRTIk",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-17T10:16:05.987Z",
+      "ph": 6.07,
+      "turbidity": 80,
+      "temperature": 31.82,
+      "dissolvedOxygen": 2.68,
+      "ecTds": 1398,
+      "waterLevel": 0.95
+    },
+    {
+      "id": "gtOJmCmv9b",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-17T16:16:05.987Z",
+      "ph": 5.99,
+      "turbidity": 75,
+      "temperature": 31.23,
+      "dissolvedOxygen": 2.32,
+      "ecTds": 1440,
+      "waterLevel": 0.91
+    },
+    {
+      "id": "yQzmgkQfgU",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-17T22:16:05.987Z",
+      "ph": 6.11,
+      "turbidity": 75,
+      "temperature": 32.63,
+      "dissolvedOxygen": 2.4,
+      "ecTds": 1404,
+      "waterLevel": 0.97
+    },
+    {
+      "id": "TF_cjnDvoE",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-18T04:16:05.987Z",
+      "ph": 6.21,
+      "turbidity": 79,
+      "temperature": 30.94,
+      "dissolvedOxygen": 2.06,
+      "ecTds": 1392,
+      "waterLevel": 0.85
+    },
+    {
+      "id": "PQDxQHKr6S",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-18T10:16:05.987Z",
+      "ph": 5.95,
+      "turbidity": 83,
+      "temperature": 32.41,
+      "dissolvedOxygen": 2.34,
+      "ecTds": 1433,
+      "waterLevel": 0.91
+    },
+    {
+      "id": "fDc5sYcrDc",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-18T16:16:05.987Z",
+      "ph": 6.27,
+      "turbidity": 72,
+      "temperature": 30.53,
+      "dissolvedOxygen": 2.74,
+      "ecTds": 1482,
+      "waterLevel": 0.8
+    },
+    {
+      "id": "XlI1XIVaGY",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-18T22:16:05.987Z",
+      "ph": 5.87,
+      "turbidity": 82,
+      "temperature": 30.65,
+      "dissolvedOxygen": 2.51,
+      "ecTds": 1411,
+      "waterLevel": 0.89
+    },
+    {
+      "id": "tNA2wjTuD4",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-19T04:16:05.987Z",
+      "ph": 6.16,
+      "turbidity": 81,
+      "temperature": 30.68,
+      "dissolvedOxygen": 2.22,
+      "ecTds": 1425,
+      "waterLevel": 0.78
+    },
+    {
+      "id": "qgDeApwPq_",
+      "pondId": "PND-008",
+      "timestamp": "2026-08-19T10:16:05.987Z",
+      "ph": 6.01,
+      "turbidity": 83,
+      "temperature": 32.39,
+      "dissolvedOxygen": 2.04,
+      "ecTds": 1397,
+      "waterLevel": 0.99
+    },
+    {
+      "id": "Edec-HPhAF",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-15T04:16:05.987Z",
+      "ph": 7.28,
+      "turbidity": 15,
+      "temperature": 26.81,
+      "dissolvedOxygen": 7,
+      "ecTds": 430,
+      "waterLevel": 2.93
+    },
+    {
+      "id": "hmLzKgBTPK",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-15T10:16:05.987Z",
+      "ph": 6.97,
+      "turbidity": 14,
+      "temperature": 28.07,
+      "dissolvedOxygen": 6.58,
+      "ecTds": 407,
+      "waterLevel": 2.83
+    },
+    {
+      "id": "9_12tbTA2N",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-15T16:16:05.987Z",
+      "ph": 7.39,
+      "turbidity": 17,
+      "temperature": 27.93,
+      "dissolvedOxygen": 6.51,
+      "ecTds": 438,
+      "waterLevel": 2.73
+    },
+    {
+      "id": "lCROnUPXoP",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-15T22:16:05.987Z",
+      "ph": 7.21,
+      "turbidity": 18,
+      "temperature": 27.3,
+      "dissolvedOxygen": 6.6,
+      "ecTds": 465,
+      "waterLevel": 2.85
+    },
+    {
+      "id": "VESsh94O02",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-16T04:16:05.987Z",
+      "ph": 7.37,
+      "turbidity": 15,
+      "temperature": 27.15,
+      "dissolvedOxygen": 6.46,
+      "ecTds": 472,
+      "waterLevel": 2.77
+    },
+    {
+      "id": "pTsgRypzVU",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-16T10:16:05.987Z",
+      "ph": 7.15,
+      "turbidity": 12,
+      "temperature": 28.5,
+      "dissolvedOxygen": 6.89,
+      "ecTds": 415,
+      "waterLevel": 2.88
+    },
+    {
+      "id": "kv3Nv_o2Ac",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-16T16:16:05.987Z",
+      "ph": 7.32,
+      "turbidity": 16,
+      "temperature": 27.19,
+      "dissolvedOxygen": 6.69,
+      "ecTds": 382,
+      "waterLevel": 2.92
+    },
+    {
+      "id": "P6qk2XKyt9",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-16T22:16:05.987Z",
+      "ph": 7.34,
+      "turbidity": 19,
+      "temperature": 27.84,
+      "dissolvedOxygen": 6.42,
+      "ecTds": 380,
+      "waterLevel": 2.77
+    },
+    {
+      "id": "hjhVqY_FHe",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-17T04:16:05.987Z",
+      "ph": 7.32,
+      "turbidity": 19,
+      "temperature": 28.08,
+      "dissolvedOxygen": 6.48,
+      "ecTds": 454,
+      "waterLevel": 2.65
+    },
+    {
+      "id": "N_KIuyPVpX",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-17T10:16:05.987Z",
+      "ph": 7.08,
+      "turbidity": 11,
+      "temperature": 26.54,
+      "dissolvedOxygen": 6.96,
+      "ecTds": 466,
+      "waterLevel": 2.85
+    },
+    {
+      "id": "XmRnHUSMpb",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-17T16:16:05.987Z",
+      "ph": 7,
+      "turbidity": 13,
+      "temperature": 27.62,
+      "dissolvedOxygen": 7.18,
+      "ecTds": 459,
+      "waterLevel": 2.66
+    },
+    {
+      "id": "UBHKAAVJCY",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-17T22:16:05.987Z",
+      "ph": 6.98,
+      "turbidity": 14,
+      "temperature": 28.3,
+      "dissolvedOxygen": 6.69,
+      "ecTds": 452,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "5Yggqy6DtV",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-18T04:16:05.987Z",
+      "ph": 7.33,
+      "turbidity": 18,
+      "temperature": 27.93,
+      "dissolvedOxygen": 7,
+      "ecTds": 407,
+      "waterLevel": 2.92
+    },
+    {
+      "id": "StA7xZXMrm",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-18T10:16:05.987Z",
+      "ph": 6.96,
+      "turbidity": 14,
+      "temperature": 28.23,
+      "dissolvedOxygen": 6.85,
+      "ecTds": 409,
+      "waterLevel": 2.82
+    },
+    {
+      "id": "ycDQFXWIE8",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-18T16:16:05.987Z",
+      "ph": 7.31,
+      "turbidity": 9,
+      "temperature": 26.77,
+      "dissolvedOxygen": 6.5,
+      "ecTds": 426,
+      "waterLevel": 2.68
+    },
+    {
+      "id": "GQ_h-gEhUQ",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-18T22:16:05.987Z",
+      "ph": 7.26,
+      "turbidity": 8,
+      "temperature": 26.52,
+      "dissolvedOxygen": 7.19,
+      "ecTds": 385,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "fGR4sw1qvp",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-19T04:16:05.987Z",
+      "ph": 7.19,
+      "turbidity": 14,
+      "temperature": 26.73,
+      "dissolvedOxygen": 6.89,
+      "ecTds": 371,
+      "waterLevel": 2.87
+    },
+    {
+      "id": "7wInCKNr-s",
+      "pondId": "PND-009",
+      "timestamp": "2026-08-19T10:16:05.987Z",
+      "ph": 7.34,
+      "turbidity": 17,
+      "temperature": 27.84,
+      "dissolvedOxygen": 7.11,
+      "ecTds": 463,
+      "waterLevel": 2.84
+    },
+    {
+      "id": "pWdm8yD2a-",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-15T04:16:05.988Z",
+      "ph": 6.45,
+      "turbidity": 39,
+      "temperature": 29.43,
+      "dissolvedOxygen": 4.77,
+      "ecTds": 820,
+      "waterLevel": 1.5
+    },
+    {
+      "id": "QaHwBZ8_gU",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-15T10:16:05.988Z",
+      "ph": 6.57,
+      "turbidity": 48,
+      "temperature": 30.49,
+      "dissolvedOxygen": 4.55,
+      "ecTds": 832,
+      "waterLevel": 1.46
+    },
+    {
+      "id": "Q2g6sqU1RG",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-15T16:16:05.988Z",
+      "ph": 6.71,
+      "turbidity": 39,
+      "temperature": 28.88,
+      "dissolvedOxygen": 4.33,
+      "ecTds": 796,
+      "waterLevel": 1.69
+    },
+    {
+      "id": "CuHOVTjhox",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-15T22:16:05.988Z",
+      "ph": 6.77,
+      "turbidity": 43,
+      "temperature": 30.6,
+      "dissolvedOxygen": 4.42,
+      "ecTds": 837,
+      "waterLevel": 1.75
+    },
+    {
+      "id": "tOHdu0WKLE",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-16T04:16:05.988Z",
+      "ph": 6.95,
+      "turbidity": 36,
+      "temperature": 29.68,
+      "dissolvedOxygen": 4.64,
+      "ecTds": 781,
+      "waterLevel": 1.56
+    },
+    {
+      "id": "ECoV5AxdqA",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-16T10:16:05.988Z",
+      "ph": 6.78,
+      "turbidity": 37,
+      "temperature": 29.47,
+      "dissolvedOxygen": 4.97,
+      "ecTds": 764,
+      "waterLevel": 1.59
+    },
+    {
+      "id": "xDtr3_3GFs",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-16T16:16:05.988Z",
+      "ph": 6.65,
+      "turbidity": 43,
+      "temperature": 28.67,
+      "dissolvedOxygen": 4.68,
+      "ecTds": 790,
+      "waterLevel": 1.56
+    },
+    {
+      "id": "gcxpAu6kS-",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-16T22:16:05.988Z",
+      "ph": 6.53,
+      "turbidity": 46,
+      "temperature": 29.57,
+      "dissolvedOxygen": 4.77,
+      "ecTds": 831,
+      "waterLevel": 1.59
+    },
+    {
+      "id": "HhTwj49QHg",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-17T04:16:05.988Z",
+      "ph": 6.66,
+      "turbidity": 47,
+      "temperature": 29.89,
+      "dissolvedOxygen": 4.68,
+      "ecTds": 814,
+      "waterLevel": 1.55
+    },
+    {
+      "id": "pt0Vse4yCA",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-17T10:16:05.988Z",
+      "ph": 6.86,
+      "turbidity": 44,
+      "temperature": 28.83,
+      "dissolvedOxygen": 4.44,
+      "ecTds": 743,
+      "waterLevel": 1.49
+    },
+    {
+      "id": "njGBnibiyq",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-17T16:16:05.988Z",
+      "ph": 6.76,
+      "turbidity": 48,
+      "temperature": 29.21,
+      "dissolvedOxygen": 4.26,
+      "ecTds": 835,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "U5wi_NZhBI",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-17T22:16:05.988Z",
+      "ph": 6.61,
+      "turbidity": 48,
+      "temperature": 28.44,
+      "dissolvedOxygen": 4.31,
+      "ecTds": 789,
+      "waterLevel": 1.66
+    },
+    {
+      "id": "dDfZyoN7DO",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-18T04:16:05.988Z",
+      "ph": 6.5,
+      "turbidity": 48,
+      "temperature": 29.06,
+      "dissolvedOxygen": 4.27,
+      "ecTds": 736,
+      "waterLevel": 1.48
+    },
+    {
+      "id": "6gbQghRF5Q",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-18T10:16:05.988Z",
+      "ph": 6.59,
+      "turbidity": 46,
+      "temperature": 30.09,
+      "dissolvedOxygen": 4.75,
+      "ecTds": 840,
+      "waterLevel": 1.61
+    },
+    {
+      "id": "jDsuHU-nnV",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-18T16:16:05.988Z",
+      "ph": 6.55,
+      "turbidity": 39,
+      "temperature": 28.53,
+      "dissolvedOxygen": 4.46,
+      "ecTds": 722,
+      "waterLevel": 1.53
+    },
+    {
+      "id": "LwU462Px0G",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-18T22:16:05.988Z",
+      "ph": 6.54,
+      "turbidity": 37,
+      "temperature": 28.59,
+      "dissolvedOxygen": 4.99,
+      "ecTds": 802,
+      "waterLevel": 1.49
+    },
+    {
+      "id": "EFA1OLrdr8",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-19T04:16:05.988Z",
+      "ph": 6.87,
+      "turbidity": 37,
+      "temperature": 28.52,
+      "dissolvedOxygen": 4.59,
+      "ecTds": 757,
+      "waterLevel": 1.57
+    },
+    {
+      "id": "7TT7l9onp2",
+      "pondId": "PND-010",
+      "timestamp": "2026-08-19T10:16:05.988Z",
+      "ph": 6.78,
+      "turbidity": 47,
+      "temperature": 29.05,
+      "dissolvedOxygen": 4.29,
+      "ecTds": 786,
+      "waterLevel": 1.73
+    }
+  ],
+  "camera_detections": [
+    {
+      "id": "E8FVpOrOLV",
+      "pondId": "PND-004",
+      "cameraId": "CAM-004",
+      "timestamp": "2026-08-19T07:16:05.987Z",
+      "type": "floating_waste",
+      "confidence": 0.88,
+      "location": "North side of pond",
+      "imageUrl": "/demo-media/detection-1.svg",
+      "status": "CONFIRMED_POLLUTION"
+    },
+    {
+      "id": "zsVLrGFTkS",
+      "pondId": "PND-005",
+      "cameraId": "CAM-005",
+      "timestamp": "2026-08-19T07:16:05.987Z",
+      "type": "floating_waste",
+      "confidence": 0.88,
+      "location": "North side of pond",
+      "imageUrl": "/demo-media/detection-1.svg",
+      "status": "CONFIRMED_POLLUTION"
+    },
+    {
+      "id": "oqW09hMrox",
+      "pondId": "PND-007",
+      "cameraId": "CAM-007",
+      "timestamp": "2026-08-19T07:16:05.987Z",
+      "type": "floating_waste",
+      "confidence": 0.88,
+      "location": "North side of pond",
+      "imageUrl": "/demo-media/detection-1.svg",
+      "status": "CONFIRMED_POLLUTION"
+    },
+    {
+      "id": "35tvEYdBVk",
+      "pondId": "PND-008",
+      "cameraId": "CAM-008",
+      "timestamp": "2026-08-19T07:16:05.987Z",
+      "type": "garbage_dumping",
+      "confidence": 0.94,
+      "location": "North side of pond",
+      "imageUrl": "/demo-media/detection-1.svg",
+      "status": "CONFIRMED_POLLUTION"
+    },
+    {
+      "id": "VTQwO4uM9R",
+      "pondId": "PND-010",
+      "cameraId": "CAM-010",
+      "timestamp": "2026-08-19T07:16:05.988Z",
+      "type": "floating_waste",
+      "confidence": 0.88,
+      "location": "North side of pond",
+      "imageUrl": "/demo-media/detection-1.svg",
+      "status": "CONFIRMED_POLLUTION"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ALT-UWXI9M",
+      "pondId": "PND-004",
+      "pondName": "Rajakulam",
+      "type": "Garbage Dumping",
+      "severity": "MEDIUM",
+      "date": "2026-08-18",
+      "time": "07:46 pm",
+      "timestamp": "2026-08-18T14:16:05.988Z",
+      "status": "ACKNOWLEDGED",
+      "evidence": true,
+      "assignedAuthority": "District Water Board",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-8CN6DK",
+      "pondId": "PND-005",
+      "pondName": "Karuppan Eri",
+      "type": "Floating Waste",
+      "severity": "HIGH",
+      "date": "2026-08-17",
+      "time": "11:46 pm",
+      "timestamp": "2026-08-17T18:16:05.988Z",
+      "status": "NEW",
+      "evidence": true,
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-6N-VVD",
+      "pondId": "PND-007",
+      "pondName": "Sengulam",
+      "type": "Correlated Pollution Event",
+      "severity": "HIGH",
+      "date": "2026-08-16",
+      "time": "03:46 am",
+      "timestamp": "2026-08-16T22:16:05.988Z",
+      "status": "ACKNOWLEDGED",
+      "evidence": true,
+      "assignedAuthority": "ULB Sanitation Wing",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-L8GMMH",
+      "pondId": "PND-008",
+      "pondName": "Nila Kulam",
+      "type": "Multiple Sensor Anomaly",
+      "severity": "CRITICAL",
+      "date": "2026-08-16",
+      "time": "07:46 am",
+      "timestamp": "2026-08-16T02:16:05.989Z",
+      "status": "NEW",
+      "evidence": true,
+      "assignedAuthority": "District Water Board",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "HIGH"
+    },
+    {
+      "id": "ALT-BPCTNB",
+      "pondId": "PND-010",
+      "pondName": "Then Then Eri",
+      "type": "High Turbidity",
+      "severity": "MEDIUM",
+      "date": "2026-08-15",
+      "time": "11:46 am",
+      "timestamp": "2026-08-15T06:16:05.989Z",
+      "status": "RESOLVED",
+      "evidence": true,
+      "assignedAuthority": "Panchayat Water Committee",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-MSCN-8",
+      "pondId": "PND-001",
+      "pondName": "Periya Kulam",
+      "type": "Garbage Dumping",
+      "severity": "HIGH",
+      "date": "2026-08-14",
+      "time": "03:46 pm",
+      "timestamp": "2026-08-14T10:16:05.990Z",
+      "status": "NEW",
+      "evidence": true,
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-KSXUWY",
+      "pondId": "PND-002",
+      "pondName": "Chinna Eri",
+      "type": "Floating Waste",
+      "severity": "HIGH",
+      "date": "2026-08-13",
+      "time": "07:46 pm",
+      "timestamp": "2026-08-13T14:16:05.990Z",
+      "status": "ACKNOWLEDGED",
+      "evidence": true,
+      "assignedAuthority": "Panchayat Water Committee",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-45FTAG",
+      "pondId": "PND-003",
+      "pondName": "Vellai Kulam",
+      "type": "Correlated Pollution Event",
+      "severity": "CRITICAL",
+      "date": "2026-08-12",
+      "time": "11:46 pm",
+      "timestamp": "2026-08-12T18:16:05.990Z",
+      "status": "NEW",
+      "evidence": true,
+      "assignedAuthority": "ULB Sanitation Wing",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "HIGH"
+    },
+    {
+      "id": "ALT-N9YQAJ",
+      "pondId": "PND-004",
+      "pondName": "Rajakulam",
+      "type": "Multiple Sensor Anomaly",
+      "severity": "MEDIUM",
+      "date": "2026-08-11",
+      "time": "03:46 am",
+      "timestamp": "2026-08-11T22:16:05.990Z",
+      "status": "ACKNOWLEDGED",
+      "evidence": true,
+      "assignedAuthority": "District Water Board",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    },
+    {
+      "id": "ALT-IT5PUY",
+      "pondId": "PND-005",
+      "pondName": "Karuppan Eri",
+      "type": "High Turbidity",
+      "severity": "HIGH",
+      "date": "2026-08-11",
+      "time": "07:46 am",
+      "timestamp": "2026-08-11T02:16:05.990Z",
+      "status": "RESOLVED",
+      "evidence": true,
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "reasons": [
+        "Garbage dumping detected by AI camera",
+        "Turbidity +180% (18 -> 52 NTU)"
+      ],
+      "correlation": "MEDIUM"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "INC-2026-001",
+      "alertId": "ALT-UWXI9M",
+      "pondId": "PND-004",
+      "type": "Garbage Dumping",
+      "severity": "MEDIUM",
+      "date": "2026-08-18",
+      "time": "07:46 pm",
+      "timestamp": "2026-08-18T14:16:05.988Z",
+      "location": "North side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.9,
+        "imageUrl": "/demo-media/detection-1.svg"
+      },
+      "status": "OPEN",
+      "assignedAuthority": "District Water Board",
+      "timeline": [
+        {
+          "time": "07:46 pm",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-18T14:16:05.988Z"
+        },
+        {
+          "time": "07:46 pm",
+          "label": "Alert generated",
+          "timestamp": "2026-08-18T14:16:05.988Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-002",
+      "alertId": "ALT-8CN6DK",
+      "pondId": "PND-005",
+      "type": "Floating Waste",
+      "severity": "HIGH",
+      "date": "2026-08-17",
+      "time": "11:46 pm",
+      "timestamp": "2026-08-17T18:16:05.988Z",
+      "location": "South side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.91,
+        "imageUrl": "/demo-media/detection-2.svg"
+      },
+      "status": "VERIFIED",
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "timeline": [
+        {
+          "time": "11:46 pm",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-17T18:16:05.988Z"
+        },
+        {
+          "time": "11:46 pm",
+          "label": "Alert generated",
+          "timestamp": "2026-08-17T18:16:05.988Z"
+        },
+        {
+          "time": "11:46 pm",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-17T18:16:05.988Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-003",
+      "alertId": "ALT-6N-VVD",
+      "pondId": "PND-007",
+      "type": "Correlated Pollution Event",
+      "severity": "HIGH",
+      "date": "2026-08-16",
+      "time": "03:46 am",
+      "timestamp": "2026-08-16T22:16:05.988Z",
+      "location": "East side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.92,
+        "imageUrl": "/demo-media/detection-3.svg"
+      },
+      "status": "INSPECTION_STARTED",
+      "assignedAuthority": "ULB Sanitation Wing",
+      "timeline": [
+        {
+          "time": "03:46 am",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-16T22:16:05.988Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Alert generated",
+          "timestamp": "2026-08-16T22:16:05.988Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-16T22:16:05.988Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-16T22:16:05.988Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-004",
+      "alertId": "ALT-L8GMMH",
+      "pondId": "PND-008",
+      "type": "Multiple Sensor Anomaly",
+      "severity": "CRITICAL",
+      "date": "2026-08-16",
+      "time": "07:46 am",
+      "timestamp": "2026-08-16T02:16:05.989Z",
+      "location": "West side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.93,
+        "imageUrl": "/demo-media/detection-4.svg"
+      },
+      "status": "ACTION_TAKEN",
+      "assignedAuthority": "District Water Board",
+      "timeline": [
+        {
+          "time": "07:46 am",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-16T02:16:05.989Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Alert generated",
+          "timestamp": "2026-08-16T02:16:05.989Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-16T02:16:05.989Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-16T02:16:05.989Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Corrective action recorded",
+          "timestamp": "2026-08-16T02:16:05.989Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-005",
+      "alertId": "ALT-BPCTNB",
+      "pondId": "PND-010",
+      "type": "High Turbidity",
+      "severity": "MEDIUM",
+      "date": "2026-08-15",
+      "time": "11:46 am",
+      "timestamp": "2026-08-15T06:16:05.989Z",
+      "location": "North side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.9400000000000001,
+        "imageUrl": "/demo-media/detection-1.svg"
+      },
+      "status": "RESOLVED",
+      "assignedAuthority": "Panchayat Water Committee",
+      "timeline": [
+        {
+          "time": "11:46 am",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        },
+        {
+          "time": "11:46 am",
+          "label": "Alert generated",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        },
+        {
+          "time": "11:46 am",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        },
+        {
+          "time": "11:46 am",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        },
+        {
+          "time": "11:46 am",
+          "label": "Corrective action recorded",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        },
+        {
+          "time": "11:46 am",
+          "label": "Incident resolved",
+          "timestamp": "2026-08-15T06:16:05.989Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-006",
+      "alertId": "ALT-MSCN-8",
+      "pondId": "PND-001",
+      "type": "Garbage Dumping",
+      "severity": "HIGH",
+      "date": "2026-08-14",
+      "time": "03:46 pm",
+      "timestamp": "2026-08-14T10:16:05.990Z",
+      "location": "South side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.9,
+        "imageUrl": "/demo-media/detection-2.svg"
+      },
+      "status": "OPEN",
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "timeline": [
+        {
+          "time": "03:46 pm",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-14T10:16:05.990Z"
+        },
+        {
+          "time": "03:46 pm",
+          "label": "Alert generated",
+          "timestamp": "2026-08-14T10:16:05.990Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-007",
+      "alertId": "ALT-KSXUWY",
+      "pondId": "PND-002",
+      "type": "Floating Waste",
+      "severity": "HIGH",
+      "date": "2026-08-13",
+      "time": "07:46 pm",
+      "timestamp": "2026-08-13T14:16:05.990Z",
+      "location": "East side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.91,
+        "imageUrl": "/demo-media/detection-3.svg"
+      },
+      "status": "VERIFIED",
+      "assignedAuthority": "Panchayat Water Committee",
+      "timeline": [
+        {
+          "time": "07:46 pm",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-13T14:16:05.990Z"
+        },
+        {
+          "time": "07:46 pm",
+          "label": "Alert generated",
+          "timestamp": "2026-08-13T14:16:05.990Z"
+        },
+        {
+          "time": "07:46 pm",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-13T14:16:05.990Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-008",
+      "alertId": "ALT-45FTAG",
+      "pondId": "PND-003",
+      "type": "Correlated Pollution Event",
+      "severity": "CRITICAL",
+      "date": "2026-08-12",
+      "time": "11:46 pm",
+      "timestamp": "2026-08-12T18:16:05.990Z",
+      "location": "West side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.92,
+        "imageUrl": "/demo-media/detection-4.svg"
+      },
+      "status": "INSPECTION_STARTED",
+      "assignedAuthority": "ULB Sanitation Wing",
+      "timeline": [
+        {
+          "time": "11:46 pm",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-12T18:16:05.990Z"
+        },
+        {
+          "time": "11:46 pm",
+          "label": "Alert generated",
+          "timestamp": "2026-08-12T18:16:05.990Z"
+        },
+        {
+          "time": "11:46 pm",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-12T18:16:05.990Z"
+        },
+        {
+          "time": "11:46 pm",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-12T18:16:05.990Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-009",
+      "alertId": "ALT-N9YQAJ",
+      "pondId": "PND-004",
+      "type": "Multiple Sensor Anomaly",
+      "severity": "MEDIUM",
+      "date": "2026-08-11",
+      "time": "03:46 am",
+      "timestamp": "2026-08-11T22:16:05.990Z",
+      "location": "North side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.93,
+        "imageUrl": "/demo-media/detection-1.svg"
+      },
+      "status": "ACTION_TAKEN",
+      "assignedAuthority": "District Water Board",
+      "timeline": [
+        {
+          "time": "03:46 am",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-11T22:16:05.990Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Alert generated",
+          "timestamp": "2026-08-11T22:16:05.990Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-11T22:16:05.990Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-11T22:16:05.990Z"
+        },
+        {
+          "time": "03:46 am",
+          "label": "Corrective action recorded",
+          "timestamp": "2026-08-11T22:16:05.990Z"
+        }
+      ]
+    },
+    {
+      "id": "INC-2026-010",
+      "alertId": "ALT-IT5PUY",
+      "pondId": "PND-005",
+      "type": "High Turbidity",
+      "severity": "HIGH",
+      "date": "2026-08-11",
+      "time": "07:46 am",
+      "timestamp": "2026-08-11T02:16:05.990Z",
+      "location": "South side of pond",
+      "sensorEvidence": {
+        "turbidity": [
+          18,
+          52
+        ],
+        "dissolvedOxygen": [
+          6.7,
+          5.9
+        ],
+        "ph": [
+          7.1,
+          6.6
+        ]
+      },
+      "cameraEvidence": {
+        "type": "garbage_dumping",
+        "confidence": 0.9400000000000001,
+        "imageUrl": "/demo-media/detection-2.svg"
+      },
+      "status": "RESOLVED",
+      "assignedAuthority": "Madurai Corporation - Env. Cell",
+      "timeline": [
+        {
+          "time": "07:46 am",
+          "label": "Pollution detected",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Alert generated",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Authority acknowledged",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Field inspection started",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Corrective action recorded",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        },
+        {
+          "time": "07:46 am",
+          "label": "Incident resolved",
+          "timestamp": "2026-08-11T02:16:05.990Z"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "rLaiv60Riz",
+      "incidentId": "INC-2026-004",
+      "actionType": "Waste Removal",
+      "assignedTo": "District Water Board",
+      "date": "2026-08-16",
+      "description": "Inspection completed. Waste removed from pond boundary.",
+      "status": "IN_PROGRESS",
+      "remarks": "Awaiting follow-up verification."
+    },
+    {
+      "id": "YZn4NHMf3d",
+      "incidentId": "INC-2026-005",
+      "actionType": "Waste Removal",
+      "assignedTo": "Panchayat Water Committee",
+      "date": "2026-08-15",
+      "description": "Inspection completed. Waste removed from pond boundary.",
+      "status": "COMPLETED",
+      "remarks": "Verified clean on follow-up visit."
+    },
+    {
+      "id": "u3V8k3eLVS",
+      "incidentId": "INC-2026-009",
+      "actionType": "Waste Removal",
+      "assignedTo": "District Water Board",
+      "date": "2026-08-11",
+      "description": "Inspection completed. Waste removed from pond boundary.",
+      "status": "IN_PROGRESS",
+      "remarks": "Awaiting follow-up verification."
+    },
+    {
+      "id": "K8a-lYoFeo",
+      "incidentId": "INC-2026-010",
+      "actionType": "Waste Removal",
+      "assignedTo": "Madurai Corporation - Env. Cell",
+      "date": "2026-08-11",
+      "description": "Inspection completed. Waste removed from pond boundary.",
+      "status": "COMPLETED",
+      "remarks": "Verified clean on follow-up visit."
+    }
+  ],
+  "users": [
+    {
+      "id": "TWdRe3up6y",
+      "name": "Authority Admin",
+      "email": "admin@pondshield.demo",
+      "password": "admin123",
+      "role": "Authority Admin"
+    }
+  ]
+}
