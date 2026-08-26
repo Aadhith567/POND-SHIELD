@@ -1,86 +1,72 @@
-# \# POND-SHIELD
+##  POND-SHIELD
 
-# 
 
-# \## Smart Water Body Protection System — AI + IoT Monitoring for India's Ponds
+### Smart Water Body Protection System — AI + IoT Monitoring for India's Ponds
 
-# 
 
-# A functional full-stack prototype: React/Vite frontend + Express backend, implementing the full:
+### A functional full-stack prototype: React/Vite frontend + Express backend, implementing the full:
 
-# 
 
-# \*\*SENSE → WATCH → CORRELATE → ALERT → ACT → VERIFY → RECORD\*\*
+### \*\*SENSE → WATCH → CORRELATE → ALERT → ACT → VERIFY → RECORD\*\*
 
-# 
+## workflow described in the project brief.
 
-# workflow described in the project brief.
+### > \*\*This is a prototype.\*\* No physical ESP32 hardware is connected. Sensor data is simulated by \*\*Demo Mode\*\*. The AI camera page uses your \*\*laptop's webcam\*\* as a stand-in for the outdoor AI camera, with either a real (best-effort) browser object-detection model or a clearly-labelled \*\*Simulated AI Event\*\*. Nothing here is presented as connected to real field hardware.
 
-# 
-
-# > \*\*This is a prototype.\*\* No physical ESP32 hardware is connected. Sensor data is simulated by \*\*Demo Mode\*\*. The AI camera page uses your \*\*laptop's webcam\*\* as a stand-in for the outdoor AI camera, with either a real (best-effort) browser object-detection model or a clearly-labelled \*\*Simulated AI Event\*\*. Nothing here is presented as connected to real field hardware.
-
-# 
 
 # \---
 
-# 
+## 1. Folder Structure
 
-# \## 1. Folder Structure
+### pond-shield/
 
-# 
+### ├── backend/
 
-# ```text
+### │   ├── controllers/       # Request handlers
 
-# pond-shield/
+### │   ├── routes/             # Express routers
 
-# ├── backend/
+### │   ├── services/           # Health score, correlation, alerts, demo simulator
 
-# │   ├── controllers/       # Request handlers
+### │   ├── models/schema.js    # JSDoc data model reference
 
-# │   ├── routes/             # Express routers
+### │   ├── database/           # JSON file-store database + seed generator
 
-# │   ├── services/           # Health score, correlation, alerts, demo simulator
+### │   ├── server.js
 
-# │   ├── models/schema.js    # JSDoc data model reference
+### │   └── package.json
 
-# │   ├── database/           # JSON file-store database + seed generator
+### │
 
-# │   ├── server.js
+### ├── frontend/
 
-# │   └── package.json
+### │   ├── src/
 
-# │
+### │   │   ├── components/     # Reusable UI components
 
-# ├── frontend/
+### │   │   ├── pages/          # Application pages
 
-# │   ├── src/
+### │   │   ├── layouts/        # Sidebar, AppLayout, NotificationBell
 
-# │   │   ├── components/     # Reusable UI components
+### │   │   ├── charts/         # SensorLineChart
 
-# │   │   ├── pages/          # Application pages
+### │   │   ├── services/       # API, camera and AI services
 
-# │   │   ├── layouts/        # Sidebar, AppLayout, NotificationBell
+### │   │   ├── context/        # AuthContext, DemoModeContext
 
-# │   │   ├── charts/         # SensorLineChart
+### │   │   ├── utils/          # Status, severity and sensor helpers
 
-# │   │   ├── services/       # API, camera and AI services
+### │   │   ├── App.jsx
 
-# │   │   ├── context/        # AuthContext, DemoModeContext
+### │   │   └── main.jsx
 
-# │   │   ├── utils/          # Status, severity and sensor helpers
+### │   │
 
-# │   │   ├── App.jsx
+### │   ├── public/demo-media/  # Placeholder SVGs for simulated AI camera
 
-# │   │   └── main.jsx
+### │   └── package.json
 
-# │   │
+### │
 
-# │   ├── public/demo-media/  # Placeholder SVGs for simulated AI camera
-
-# │   └── package.json
-
-# │
-
-# └── README.md
+### └── README.md
 
